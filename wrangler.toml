@@ -10,4 +10,4 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "tea-tracker-2027"
-database_id = "REPLACE_WITH_DATABASE_ID"
+database_id = "d7786ee5-7eb8-484d-8e10-6b008f8b2768"
